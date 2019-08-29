@@ -15,6 +15,9 @@ Below is sample configuration:
 If you wish to you can check `Fine Tuning` section to set everything up to your liking. Those settings are little more
 advanced and most users won't find anything useful there.
 
+Don't worry too much about making a mistake - `hisho86` will check your configuration before starting and tell you if
+something looks fishy.
+
 With configuration complete run `hisho86.exe` again. You should see main menu:
 
 [MainMenuScreenshot]
